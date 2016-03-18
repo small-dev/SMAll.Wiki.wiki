@@ -8,17 +8,17 @@ These are the categories that comprise the services belonging to the SMAll platf
 
 <table class="overview">
 	<tr>
-		<td>Clearing</td>
-		<td>Booking</td>
-		<td>Ticketing</td>
-		<td>Roaming</td>
-		<td>Business Intelligence</td>
+		<td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Clearing"></a>Clearing</td>
+		<td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Booking"></a>Booking</td>
+		<td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Ticketing"></a>Ticketing</td>
+		<td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Roaming"></a>Roaming</td>
+		<td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Business-Intelligence"></a>Business Intelligence</td>
 	</tr>
 	<tr>
-		<td>Travelling</td>
-		<td>Planning</td>
-		<td>Information</td>
-		<td>Payment</td>
-		<td>User Management</td>
+		<td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Travelling"></a>Travelling</td>
+		<td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Planning"></a>Planning</td>
+		<td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Information"></a>Information</td>
+		<td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Payment"></a>Payment</td>
+		<td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/User-Management"></a>User Management</td>
 	</tr>
 </table>
