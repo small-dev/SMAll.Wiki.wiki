@@ -4,6 +4,8 @@ This wiki contains the documentation for the architecture of the SMAll Platform
 
 ## Overview
 
+### Categories of services
+
 These are the categories that comprise the services belonging to the SMAll platform.
 
 <table class="overview">
@@ -22,3 +24,14 @@ These are the categories that comprise the services belonging to the SMAll platf
   <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Clearing">Clearing</a></td>
  </tr>
 </table>
+
+### Method of development
+
+<table>
+
+- Interface definition
+
+  - 
+
+- Data-format definition
+- 
