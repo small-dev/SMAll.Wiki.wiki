@@ -34,7 +34,7 @@ These are the categories that comprise the services belonging to the SMAll platf
   </tr>
   <tr>    
     <td> Interface </td>
-    <td> RESTful - <a href="http://swagger.io/"></a>swagger.io </td>
+    <td> RESTful - <a href="http://swagger.io/">swagger.io</a></td>
   </tr>
   <tr>    
     <td> Request data-format </td>
