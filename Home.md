@@ -33,18 +33,61 @@ These are the categories that comprise the services belonging to the SMAll platf
     <th>Standards and Tools</th>
   </tr>
   <tr>    
-    <td> Interface </td>
-    <td> 
-      <p>RESTful - <a href="http://swagger.io/">swagger.io</a></p>
-      <p>Jolie Interfaces - <a href="http://docs.jolie-lang.org/#!documentation/basics/communication_ports.html#interfaces">Documentation</a></p>
+    <td align="center">
+      <div>Interface</div>
+      <div>(<em>documentation</em>)</div>
+    </td>
+    <td>
+      <ul>
+        <li>
+          Jolie Interfaces - <a href="http://docs.jolie-lang.org/#!documentation/basics/communication_ports.html#interfaces">Documentation</a> | Wiki-style, TBD
+        </li>
+        <li>REST - <a href="http://swagger.io/">swagger.io</a> | Collection of interfaces </li>
+      </ul>
     </td>
   </tr>
   <tr>    
-    <td> Request data-format </td>
-    <td> - </td>
+    <td align="center">
+      <div>Data structure</div>
+      <div>(<em>documentation</em>)</div>
+    </td>
+    <td> 
+      <ul>
+        <li>Jolie data types - <a href="http://docs.jolie-lang.org/#!documentation/basics/communication_ports.html#data-types">Documentation</a></li>
+        <li>JSON data types - <a href="http://www.json.org/">Documentation</a></li>
+        <li>Fixed for real-time</li> 
+          <ul>
+          <li>GTFS-realtime exchange - <a href="https://developers.google.com/transit/gtfs-realtime/#data-format">gtfs-realtime</a> | <a href="https://developers.google.com/protocol-buffers/">ProtoBuf</a></li>
+          <li>SIRI/JSON - <a href="http://user47094.vs.easily.co.uk/siri/schema/1.4/examples/index.htm">SIRI</a></li>
+        </ul>
+      </ul>
+    </td>
   </tr>
   <tr>    
-    <td> Response data-format </td>
-    <td> - </td>
+    <td align="center"> 
+     <div>Data serialisation</div>
+     <div>(<em>implementation</em>)</div>
+    <td>
+        <ul>
+           <li>
+            Real-time (<a href="https://eng.uber.com/trip-data-squeeze/">uber study</a>)
+            | better use compressed/binary formats for speed
+              <ul>
+                <li>
+                  SODEP - <a href="http://docs.jolie-lang.org/#!documentation/protocols/sodep.html">Documentation</a> | do we need a sodep library in JS?
+                </li>
+                <li>
+                  SIRI/JSON/MQTT? - <a href="http://mqtt.org/">documentation</a>
+                </li>
+              </ul>
+              <li>
+                Generic
+                <ul>
+                  <li>JSON</li>
+                </ul>
+              </li>
+           </li>
+         </ul> 
+    </td>
   </tr>
 </table>
