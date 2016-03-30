@@ -34,7 +34,10 @@ These are the categories that comprise the services belonging to the SMAll platf
   </tr>
   <tr>    
     <td> Interface </td>
-    <td> RESTful - <a href="http://swagger.io/">swagger.io</a></td>
+    <td> 
+      <p>RESTful - <a href="http://swagger.io/">swagger.io</a></p>
+      <p>Jolie Interfaces - <a href="http://docs.jolie-lang.org/#!documentation/basics/communication_ports.html#interfaces">Documentation</a></p>
+    </td>
   </tr>
   <tr>    
     <td> Request data-format </td>
