@@ -28,10 +28,20 @@ These are the categories that comprise the services belonging to the SMAll platf
 ### Method of development
 
 <table>
-
-- Interface definition
-
-  - 
-
-- Data-format definition
-- 
+  <tr>
+    <th>Component</th>
+    <th>Standards and Tools</th>
+  </tr>
+  <tr>    
+    <td> Interface </td>
+    <td> RESTful - [swagger.io](http://swagger.io/) </td>
+  </tr>
+  <tr>    
+    <td> Request data-format </td>
+    <td> - </td>
+  </tr>
+  <tr>    
+    <td> Response data-format </td>
+    <td> - </td>
+  </tr>
+</table>
