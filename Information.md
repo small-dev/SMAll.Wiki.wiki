@@ -2,8 +2,8 @@ The "Information" category comprises services that provide various kinds of info
 
 <ul>
 	<li><a href="Availability">Availability</a>: of seats, parking spots, routes, ... </li> 
-	<li><a href="Delays">Delays</a>: of current rides, as timeseries on rides, ...</li> 
+	<li><a href="Delays">Delays</a>: of current rides, as time-series on rides, ...</li> 
 	<li><a href="Real-time">Real-time</a>: GPS position of vehicles, current weather, traffic, strikes, ... </li> 
 	<li><a href="Timetables">Timetables</a>: of rides, they contain data in relation line × stop × time</li> 
-	<li><a href="Maps">Maps</a>: retrieval of coordiantes given an address through OpenStreeMaps, ...</li> 
+	<li><a href="Maps">Maps</a>: retrieval of coordinates given an address through OpenStreeMaps, ...</li> 
 </ul>
