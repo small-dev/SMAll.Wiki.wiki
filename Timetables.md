@@ -45,3 +45,5 @@ type TimeTableResponse: void {
 interface TimeTableInterface {
   RequestResponse: timetable( TimeTableRequest )( TimeTableResponse )
 }</pre>
+
+Link to the [Jolie Interface](interfaces/timetables.iol).
