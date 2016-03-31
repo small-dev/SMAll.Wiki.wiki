@@ -15,7 +15,7 @@ The `timetable` service returns the timetable correspondent to an `agency`, a `l
         "agency" : string,
         "id" : string
         },
-      "time" : string,
+      "time" : string
     }
   ]
 }</pre></td>
