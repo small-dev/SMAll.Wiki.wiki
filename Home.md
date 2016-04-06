@@ -29,7 +29,7 @@ In addition, the small platform provides a category of services useful to build 
 
 <table>
 	<tr>
-		<td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Control"></a>Control</td>
+		<td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Control">Control</a></td>
 	</tr>
 </table>
 
