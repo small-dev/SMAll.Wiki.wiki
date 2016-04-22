@@ -57,10 +57,10 @@
     }
 
 ## Example of compliant SMAll Service
-     ______________________    _____________
-    |                       ->              |
-    |  RequestForwarder     <-   Service    |
-    |______________________|  |_____________|
+     _______     ____________    __________________    ________
+    |         ->              ->                    ->         |
+    | Client  <-  Dispatcher  <-  RequestForwarder  <-  Server |
+    |_______|   |____________|  |__________________|  |________|
 
 The `RequestForwarder` is put "in front" of normal services at deployment-time.
 
