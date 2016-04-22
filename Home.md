@@ -6,6 +6,12 @@ This wiki contains the documentation for the architecture of the SMAll Platform
 
 ### Categories of services
 
+In addition, the small platform provides a category of services useful to build a marketplace on top of said mobility services:
+
+<span style="font-size:large;">
+  <a href="https://github.com/small-dev/SMAll.Wiki/wiki/Control">Control</a></td>
+</span>
+
 These are the categories that comprise the mobility services belonging to the SMAll platform.
 
 <table class="overview">
@@ -23,14 +29,6 @@ These are the categories that comprise the mobility services belonging to the SM
   <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Roaming">Roaming</a></td>
   <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Clearing">Clearing</a></td>
  </tr>
-</table>
-
-In addition, the small platform provides a category of services useful to build a marketplace on top of said mobility services:
-
-<table>
-	<tr>
-		<td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Control">Control</a></td>
-	</tr>
 </table>
 
 ### Method of development
