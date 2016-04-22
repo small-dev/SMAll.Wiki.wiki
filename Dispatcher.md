@@ -49,7 +49,8 @@
 ## Dispatch Behaviour
 
     dispatch( request )( response ){
-      checkAuthorization@AuthorizationManager( { .request << request.token, .serviceID << request.serviceID } )( request.dispatchToken );
+      authRequest << { .request << request.token, .serviceID << request.serviceID };
+      checkAuthorization@AuthorizationManager( authRequest )( request.dispatchToken );
       checkQoS@QoSManager( { request.username, request.serviceID } )( ? ); // TBD
       getServiceLocation@ServiceRegistry( request.serviceID )( Service );
       forwardRequest@Service( request )( response )
