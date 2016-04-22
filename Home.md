@@ -6,11 +6,11 @@ This wiki contains the documentation for the architecture of the SMAll Platform
 
 ### Categories of services
 
-The core of the SMAll platform is a category of services useful to build a marketplace of services:
+The core of the SMAll platform is a category of services for building a marketplace of services:
 
 <a href="https://github.com/small-dev/SMAll.Wiki/wiki/Control">Control</a></td>
 
-In addition, SMAll also defines a set of categories of services  comprise the mobility services belonging to the SMAll platform.
+The SMAll platform also defines a set of categories of services for mobility:
 
 <table class="overview">
  <tr>
