@@ -1,73 +1,76 @@
-// # Tentative Dispatcher Service implementation
+# Tentative Dispatcher Service implementation
 
-type ServiceRequestType: void {
-  .operation: string
-  .request: undefined
-  .dispatchToken: string
-}
+## Types and Interfaces
 
-type DispatchRequest: void {
-  .username: string
-  .serviceID: string
-  .request: ServiceRequestType
-  .reqToken: raw
-}
+  type ServiceRequestType: void {
+    .operation: string
+    .request: undefined
+    .dispatchToken: string
+  }
 
-type DispatchResponse: void {
-  .response: undefined
-  .resToken: raw
-}
+  type DispatchRequest: void {
+    .username: string
+    .serviceID: string
+    .request: ServiceRequestType
+    .reqToken: raw
+  }
 
-interface DispatcherInterface {
-  RequestResponse: dispatch( DispatchRequest )( DispatcherResponse )
-}
+  type DispatchResponse: void {
+    .response: undefined
+    .resToken: raw
+  }
 
-type AuthorizationRequest: void {
-  .reqToken: raw
-  .serviceID: string
-}
+  interface DispatcherInterface {
+    RequestResponse: dispatch( DispatchRequest )( DispatcherResponse )
+  }
 
-interface AuthorizationManagerInterface {
-  RequestResponse: checkAuthorization( AuthorizationRequest )( raw ) throws PermissionDeniedException( void )
-}
+  type AuthorizationRequest: void {
+    .reqToken: raw
+    .serviceID: string
+  }
 
-interface RequestForwardInterface {
-  RequestResponse: forwardRequest( ServiceRequestType )( DispatchResponse )
-}
+  interface AuthorizationManagerInterface {
+    RequestResponse: checkAuthorization( AuthorizationRequest )( raw ) throws PermissionDeniedException( void )
+  }
 
-interface ServiceRegistryInterface {
-  RequestResponse: getServiceLocation( string )( Binding )
-}
+  interface RequestForwardInterface {
+    RequestResponse: forwardRequest( ServiceRequestType )( DispatchResponse )
+  }
 
-outputPort Service {
-  Interfaces: RequestForwardInterface
-}
+  interface ServiceRegistryInterface {
+    RequestResponse: getServiceLocation( string )( Binding )
+  }
+
+  outputPort Service {
+    Interfaces: RequestForwardInterface
+  }
 
 
-Dispatch Behaviour
+## Dispatch Behaviour
 
-dispatch( request )( response ){
-  checkAuthorization@AuthorizationManager( { .request << request.token, .serviceID << request.serviceID } )( request.dispatchToken );
-  checkQoS@QoSManager( { request.username, request.serviceID } )( ? ); // TBD
-  getServiceLocation@ServiceRegistry( request.serviceID )( Service );
-  forwardRequest@Service( request )( response )
+  dispatch( request )( response ){
+    checkAuthorization@AuthorizationManager( { .request << request.token, .serviceID << request.serviceID } )( request.dispatchToken );
+    checkQoS@QoSManager( { request.username, request.serviceID } )( ? ); // TBD
+    getServiceLocation@ServiceRegistry( request.serviceID )( Service );
+    forwardRequest@Service( request )( response )
+  }
 
-Example of compliant SMAll Service
- ______________________    _____________
-|                       ->              |
-|  RequestForwarder     <-   Service    |
-|______________________|  |_____________|
+## Example of compliant SMAll Service
+   ______________________    _____________
+  |                       ->              |
+  |  RequestForwarder     <-   Service    |
+  |______________________|  |_____________|
 
 The RequestForwarder is put "in front" of normal services at deployment-time.
 
-forwardRequest( request )( response ){
-  checkToken@AuthorizationManager( request.dispatchToken );
-  if( request.operation == "op1" ){
-    op1@Service( request.request )( response.response );
-    getResponseToken@AuthorizationManager( serviceID )( response.token );
-  } else if ( request.operation == "op2" ){
-    ...
-  } else {
-    throw( OperationNotSupported )
+  forwardRequest( request )( response ){
+    checkToken@AuthorizationManager( request.dispatchToken );
+    if( request.operation == "op1" ){
+      op1@Service( request.request )( response.response );
+      getResponseToken@AuthorizationManager( serviceID )( response.token );
+    } else if ( request.operation == "op2" ){
+      ...
+    } else {
+      throw( OperationNotSupported )
+    }
   }
-}
