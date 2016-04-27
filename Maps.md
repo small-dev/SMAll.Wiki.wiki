@@ -71,7 +71,7 @@ type MapCoordsResponse: void {
 }
 
 
-<pre>type MapAddressRequest: void {
+type MapAddressRequest: void {
   .coords: string
 }
 
