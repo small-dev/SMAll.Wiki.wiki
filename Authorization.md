@@ -7,6 +7,7 @@ The Authorization service has two interfaces: one to manage (allow/revoke) the a
     <td>Request</td>
     <td>
       <code>POST /allowAccess</code>
+      <code>POST /revokeAccess</code>
       <pre>
 {
   [ "service": string, {
@@ -21,21 +22,6 @@ The Authorization service has two interfaces: one to manage (allow/revoke) the a
   <tr>
     <td>Response</td>
     <td><pre>string</pre></td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td>Request</td>
-    <td><code>GET </code></td>
-  </tr>
-  <tr>
-    <td>Response</td>
-    <td><pre>{
-  [
-
-  ]
-}</pre></td>
   </tr>
 </table>
 
