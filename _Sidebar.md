@@ -1,14 +1,13 @@
-<strong><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Control">Control</a></strong>
-<ul>
-<li>[Authorisation](Authorisation)</li>
-<li>[Authentication](Authentication)</li>
-<li>[Service Registry](Service Registry)</li>
-<li>[Dispatcher](Dispatcher)</li>
-<li>[Quality of Service](Quality-of-Service)</li>
-<li>[Syndication](Syndication)</li>
-<li>[Client Profile Management](Client-Profile-Management)</li>
-<li>[Control Business Intelligence](Control-Business-Intelligence)</li>
-</ul>
+[Control](https://github.com/small-dev/SMAll.Wiki/wiki/Control)
+
+- [Authorisation](https://github.com/small-dev/SMAll.Wiki/wiki/Authorisation)
+- [Authentication](https://github.com/small-dev/SMAll.Wiki/wiki/Authentication)
+- [Service Registry](https://github.com/small-dev/SMAll.Wiki/wiki/Service-Registry)
+- [Dispatcher](https://github.com/small-dev/SMAll.Wiki/wiki/Dispatcher)
+- [Quality of Service](https://github.com/small-dev/SMAll.Wiki/wiki/Quality-of-Service)
+- [Syndication](https://github.com/small-dev/SMAll.Wiki/wiki/Syndication)
+- [Client Profile Management](https://github.com/small-dev/SMAll.Wiki/wiki/Client-Profile-Management)
+- [Control Business Intelligence](https://github.com/small-dev/SMAll.Wiki/wiki/Control-Business-Intelligence)
 
 <a href="https://github.com/small-dev/SMAll.Wiki/wiki/Information">Information</a>
 
