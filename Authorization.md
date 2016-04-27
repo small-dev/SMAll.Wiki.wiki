@@ -6,8 +6,8 @@ The Authorization service has two interfaces: one to manage (allow/revoke) the a
   <tr>
     <td>Request</td>
     <td>
-      <code>POST /allowAccess</code>
-      <code>POST /revokeAccess</code>
+      <p><code>POST /allowAccess</code></p>
+      <p><code>POST /revokeAccess</code></p>
       <pre>{
   [ "service": string, {
     "operation": [ string ]
