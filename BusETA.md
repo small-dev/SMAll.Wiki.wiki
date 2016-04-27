@@ -1,0 +1,26 @@
+The BusEta service returns the Estimated Time of Arrival of the next bus correspondent to an `agency`, a `line`, and a `stop` on that line.
+
+## Restful Interface
+
+<table>
+  <tr>
+    <td>Request</td>
+    <td><code>GET /busETA/{agency}/{line}/{stop}</code></td>
+  </tr>
+  <tr>
+    <td>Response</td>
+    <td><pre>string</pre></td>
+  </tr>
+</table>
+
+## Jolie Interface
+
+<pre>type TimeTableRequest: void {
+  .agency: string
+  .line: string
+  .stop: string
+}
+
+interface BusETAInterface {
+  RequestResponse: busETA( TimeTableRequest )( string )
+}</pre>
