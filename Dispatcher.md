@@ -29,7 +29,7 @@
       .serviceID: string
     }
 
-    interface AuthorizationManagerInterface {
+    interface AuthorizationInterface {
       RequestResponse: checkAuthorization( AuthorizationRequest )( raw ) throws PermissionDeniedException( void )
     }
 
