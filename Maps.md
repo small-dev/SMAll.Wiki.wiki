@@ -17,7 +17,7 @@ The Maps service collect all the APIs that work directly on the Map Type. Most o
         }
     }
   ]
-}</pre></td>
+}</td>
   </tr>
 </table>
 
@@ -37,14 +37,14 @@ The Maps service collect all the APIs that work directly on the Map Type. Most o
         }
     }
   ]
-}</pre></td>
+}</td>
   </tr>
 </table>
 
 Ci Vanno pure tutte le richieste sulle Mappe?
 ## Jolie Interface
 
-
+<pre>
 # Ci sarà sicuro uno nativo in Jolie?
 
 type Address: void {
@@ -62,7 +62,7 @@ type Coords: void {
   }
 }
 
-<pre>type MapCoordsRequest: void {
+type MapCoordsRequest: void {
   .address: string
 }
 
