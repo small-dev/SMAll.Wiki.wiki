@@ -1,4 +1,4 @@
-[Control](https://github.com/small-dev/SMAll.Wiki/wiki/Control)
+**[Control](https://github.com/small-dev/SMAll.Wiki/wiki/Control)**
 
 - [Authorisation](https://github.com/small-dev/SMAll.Wiki/wiki/Authorisation)
 - [Authentication](https://github.com/small-dev/SMAll.Wiki/wiki/Authentication)
