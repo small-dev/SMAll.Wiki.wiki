@@ -1,4 +1,5 @@
-The Authorization service has two interfaces: one to manage (allow/revoke) the access to other users, the other to confirm/deny access to a resource, which in the context of SMAll is a couple service-operation.
+
+The Authorization service has two interfaces: one to manage (allow/revoke) the access to users, the other to confirm/deny access to a resource, which in the context of SMAll is a couple service-operation.
 
 ## Restful Interface
 
@@ -44,11 +45,14 @@ The Authorization service has two interfaces: one to manage (allow/revoke) the a
 ### Authorization Interface
   
     type AuthorizationRequest: void {
-      .reqToken: raw
-      .serviceID: string
+      .usrToken: raw
+      .service: string
+      .operation: string
     }
 
     interface AuthorizationInteface {
-      RequestResponse: checkAuthorization( AuthorizationRequest )( raw ) throws
-      PermissionDeniedException( void )
+      RequestResponse:  checkAuthorization( AuthorizationRequest )( raw ) 
+                            throws PermissionDeniedException( void ),
+                        checkDispatcherToken( raw )( void )
+                            throws DispatchTokenException( void )
     }

@@ -2,17 +2,11 @@
 
 ## Types and Interfaces
 
-    type ServiceRequestType: void {
-      .operation: string
-      .request: undefined
-     .dispatchToken: string
-    }
-
     type DispatchRequest: void {
-      .username: string
-      .serviceID: string
-      .request: ServiceRequestType
-      .reqToken: raw
+      .service: string
+      .operation: string
+      .usrToken: raw
+      .message: undefined
     }
 
     type DispatchResponse: void {
@@ -25,16 +19,25 @@
     }
 
     type AuthorizationRequest: void {
-      .reqToken: raw
-      .serviceID: string
+      .usrToken: raw
+      .service: string
+      .operation: string
     }
 
-    interface AuthorizationInterface {
-      RequestResponse: checkAuthorization( AuthorizationRequest )( raw ) throws PermissionDeniedException( void )
+    type ForwardRequestType: void {
+      .operation: string
+      .request: undefined
+    }
+
+    interface AuthorizationInteface {
+      RequestResponse:  checkAuthorization( AuthorizationRequest )( raw ) 
+                            throws PermissionDeniedException( void ),
+                        checkDispatcherToken( raw )( void )
+                            throws DispatchTokenException( void ),
     }
 
     interface RequestForwardInterface {
-      RequestResponse: forwardRequest( ServiceRequestType )( DispatchResponse )
+      RequestResponse: forwardRequest( ForwardRequestType )( DispatchResponse )
     }
 
     interface ServiceRegistryInterface {
@@ -49,10 +52,14 @@
 ## Dispatch Behaviour
 
     dispatch( request )( response ){
-      authRequest << { .request << request.token, .serviceID << request.serviceID };
-      checkAuthorization@AuthorizationManager( authRequest )( request.dispatchToken );
-      checkQoS@QoSManager( { request.username, request.serviceID } )( ? ); // TBD
-      getServiceLocation@ServiceRegistry( request.serviceID )( Service );
+      smallReq << {
+       .request = request.usrToken,
+       .service = request.service,
+       .operation = request.operation
+      };
+      checkAuthorization@AuthorizationManager( smallReq )( request.dispatchToken );
+      checkQoS@QoSManager( smallReq )( ? ); // TBD
+      getServiceLocation@ServiceRegistry( request.service )( Service );
       forwardRequest@Service( request )( response )
     }
 
@@ -65,10 +72,10 @@
 The `RequestForwarder` is put "in front" of normal services at deployment-time.
 
     forwardRequest( request )( response ){
-      checkToken@AuthorizationManager( request.dispatchToken );
+      response.token = THIS_TOKEN;
+      checkDispatcherToken@AuthorizationManager( request.dispatchToken )();
       if( request.operation == "op1" ){
-        op1@Service( request.request )( response.response );
-        getResponseToken@AuthorizationManager( serviceID )( response.token );
+        op1@Service( request.request )( response.response )
       } else if ( request.operation == "op2" ){
         ...
       } else {
