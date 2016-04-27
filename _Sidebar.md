@@ -1,6 +1,6 @@
 **[Control](https://github.com/small-dev/SMAll.Wiki/wiki/Control)**
 
-- [Authorisation](https://github.com/small-dev/SMAll.Wiki/wiki/Authorisation)
+- [Authorization](https://github.com/small-dev/SMAll.Wiki/wiki/Authorization)
 - [Authentication](https://github.com/small-dev/SMAll.Wiki/wiki/Authentication)
 - [Service Registry](https://github.com/small-dev/SMAll.Wiki/wiki/Service-Registry)
 - [Dispatcher](https://github.com/small-dev/SMAll.Wiki/wiki/Dispatcher)
