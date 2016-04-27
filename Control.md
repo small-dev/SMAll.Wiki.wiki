@@ -1,7 +1,7 @@
 The "Control" category comprises services that provide control on the access of services, these services regard
 
 - [Authentication](Authentication): of a client (API Key);
-- [Authorisation](Authentication): of an authenticated client that uses the service;
+- [Authorisation](Authorization): of an authenticated client that uses the service;
 - [Service Registry](Registry): where services register (and de-register) for usage;
 - [Dispatcher](Dispatcher): the service that forwards 
 - [Quality of Service](Quality_of_Service): e.g., the number of requests per seconds a client can issue to a service, the maximum response time of the service for that client, etc.
