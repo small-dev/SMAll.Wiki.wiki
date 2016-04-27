@@ -1,24 +1,24 @@
-(Home)[https://github.com/small-dev/SMAll.Wiki/wiki/]
+[Home](https://github.com/small-dev/SMAll.Wiki/wiki/)
 
-(Control)[https://github.com/small-dev/SMAll.Wiki/wiki/Control]
+[Control](https://github.com/small-dev/SMAll.Wiki/wiki/Control)
 
 
-(Information)[https://github.com/small-dev/SMAll.Wiki/wiki/Information]
+[Information](https://github.com/small-dev/SMAll.Wiki/wiki/Information)
 
-(Planning)[https://github.com/small-dev/SMAll.Wiki/wiki/Planning]
+[Planning](https://github.com/small-dev/SMAll.Wiki/wiki/Planning)
 
-(Business Intelligence)[https://github.com/small-dev/SMAll.Wiki/wiki/Business-Intelligence]
+[Business Intelligence](https://github.com/small-dev/SMAll.Wiki/wiki/Business-Intelligence)
 
-(User Management)[https://github.com/small-dev/SMAll.Wiki/wiki/User-Management]
+[User Management](https://github.com/small-dev/SMAll.Wiki/wiki/User-Management)
 
-(Travelling)[https://github.com/small-dev/SMAll.Wiki/wiki/Travelling]
+[Travelling](https://github.com/small-dev/SMAll.Wiki/wiki/Travelling)
 
-(Booking)[https://github.com/small-dev/SMAll.Wiki/wiki/Booking]
+[Booking](https://github.com/small-dev/SMAll.Wiki/wiki/Booking)
 
-(Payment)[https://github.com/small-dev/SMAll.Wiki/wiki/Payment]
+[Payment](https://github.com/small-dev/SMAll.Wiki/wiki/Payment)
 
-(Ticketing)[https://github.com/small-dev/SMAll.Wiki/wiki/Ticketing]
+[Ticketing](https://github.com/small-dev/SMAll.Wiki/wiki/Ticketing)
 
-(Roaming)[https://github.com/small-dev/SMAll.Wiki/wiki/Roaming]
+[Roaming](https://github.com/small-dev/SMAll.Wiki/wiki/Roaming)
 
-(Clearing)[https://github.com/small-dev/SMAll.Wiki/wiki/Clearing]
+[Clearing](https://github.com/small-dev/SMAll.Wiki/wiki/Clearing)
