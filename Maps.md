@@ -4,8 +4,8 @@ The Maps service collect all the APIs that work directly on the Map Type. Most o
 
 <table>
   <tr>
-    <td>Request Choords from address</td>
-    <td><code>GET /osm/{address}/{radius}</code></td>
+    <td>Request Coords from Address</td>
+    <td><code>GET /osm/{address}</code></td>
   </tr>
   <tr>
     <td>Response</td>
@@ -21,28 +21,71 @@ The Maps service collect all the APIs that work directly on the Map Type. Most o
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td>Request Address from Coords</td>
+    <td><code>GET /osm/{coords}</code></td>
+  </tr>
+  <tr>
+    <td>Response</td>
+    <td><pre>{
+  [
+    { "address" : {
+        "city" : string,
+        "street" : string,
+        "house number" : string
+        }
+    }
+  ]
+}</pre></td>
+  </tr>
+</table>
+
+Ci Vanno pure tutte le richieste sulle Mappe?
 ## Jolie Interface
 
-<pre>type TimeTableRequest: void {
-  .agency: string
-  .line: string
-  .stop: string
-}
 
-type TripType: void {
-  .trip : void {
-    .agency: string
-    .id: string
+# Ci sarà sicuro uno nativo in Jolie?
+
+type Address: void {
+  .Address : void {
+    .city: string
+    .street: string
+    .house_number: string
   }
-  .time: string
 }
 
-type TimeTableResponse: void {
-  ._* : TripType
+type Coords: void {
+  .coords : void {
+    .latituide: float
+    .longitude: float
+  }
 }
 
-interface TimeTableInterface {
-  RequestResponse: timetable( TimeTableRequest )( TimeTableResponse )
+<pre>type MapCoordsRequest: void {
+  .address: string
+}
+
+type MapCoordsResponse: void {
+  ._* : Coords
+}
+
+
+<pre>type MapAddressRequest: void {
+  .coords: string
+}
+
+
+type MapAddressResponse: void {
+  ._* : Address
+}
+
+interface MapCoordsInterface {
+  RequestResponse: osm( MapCoordsRequest )( MapCoordsResponse )
+}
+
+interface MapAddressInterface {
+  RequestResponse: osm( MapAddressRequest )( MapAddressRequest )
 }</pre>
 
-Link to the [Jolie Interface](interfaces/timetables.iol).
+Link to the [Jolie Interface](interfaces/maps.iol).
