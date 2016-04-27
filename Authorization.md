@@ -5,6 +5,28 @@ The Authorization service has two interfaces: one to manage (allow/revoke) the a
 <table>
   <tr>
     <td>Request</td>
+    <td>
+      <code>POST /allowAccess</code>
+      <pre>
+{
+  [ "service": string, {
+    "operation": [ string ]
+  } ],
+  .mngToken: raw
+  .usrToken: raw
+} 
+      </pre>
+    </td>
+  </tr>
+  <tr>
+    <td>Response</td>
+    <td><pre>string</pre></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>Request</td>
     <td><code>GET </code></td>
   </tr>
   <tr>
@@ -22,10 +44,11 @@ The Authorization service has two interfaces: one to manage (allow/revoke) the a
 ### Management Interface
 
     type AuthorizationType: void {
-      .service: string {
-        .operation*: string
+      .service[1,*]: string {
+        .operation[1,*]: string
       }
-      .token: raw
+      .mngToken: raw
+      .usrToken: raw
     }
 
     interface AuthorizationManagementInterface {
