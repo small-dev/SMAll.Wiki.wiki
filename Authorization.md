@@ -21,27 +21,27 @@ The Authorization service has two interfaces: one to manage (allow/revoke) the a
 
 ### Management Interface
 
-  type AuthorizationType: void {
-    .service: string {
-      .operation*: string
+    type AuthorizationType: void {
+      .service: string {
+        .operation*: string
+      }
+      .token: raw
     }
-    .token: raw
-  }
 
-  interface AuthorizationManagementInterface {
-    RequestResponse:  allowAccess( AuthorizationType )( string ),
-                      revokeAccess( AuthorizationType )( string )
-  }
+    interface AuthorizationManagementInterface {
+      RequestResponse:  allowAccess( AuthorizationType )( string ),
+                        revokeAccess( AuthorizationType )( string )
+    }
 
 
 ### Authorization Interface
   
-  type AuthorizationRequest: void {
-    .reqToken: raw
-    .serviceID: string
-  }
+    type AuthorizationRequest: void {
+      .reqToken: raw
+      .serviceID: string
+    }
 
-  interface AuthorizationInteface {
-    RequestResponse: checkAuthorization( AuthorizationRequest )( raw ) throws
-    PermissionDeniedException( void )
-  }
+    interface AuthorizationInteface {
+      RequestResponse: checkAuthorization( AuthorizationRequest )( raw ) throws
+      PermissionDeniedException( void )
+    }
