@@ -8,8 +8,8 @@ This wiki contains the documentation for the architecture of the SMAll Platform
 
 The core of the SMAll platform is a category of services for building a marketplace of services:
 
-<p style="text-align: center;">
-<strong><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Control">Control</a></strong></p>
+<div style="text-align: center;">
+<strong><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Control">Control</a></strong></div>
 
 The SMAll platform also defines a set of categories of services for mobility:
 
