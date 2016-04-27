@@ -8,15 +8,13 @@ The Authorization service has two interfaces: one to manage (allow/revoke) the a
     <td>
       <code>POST /allowAccess</code>
       <code>POST /revokeAccess</code>
-      <pre>
-{
+      <pre>{
   [ "service": string, {
     "operation": [ string ]
   } ],
   .mngToken: raw
   .usrToken: raw
-} 
-      </pre>
+}</pre>
     </td>
   </tr>
   <tr>
