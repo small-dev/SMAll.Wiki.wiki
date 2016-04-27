@@ -1,7 +1,8 @@
 <a href="https://github.com/small-dev/SMAll.Wiki/wiki/">Home</a>
 <ul>
 <li><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Control">Control</a></li>
----
+</ul>
+<ul>
 <li><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Information">Information</a></li>
 <li><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Planning">Planning</a></li>
 <li><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Business-Intelligence">Business Intelligence</a></li>
