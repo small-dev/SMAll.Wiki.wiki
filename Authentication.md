@@ -22,7 +22,7 @@ The Authentication service provide the Sign on for each SMAll compliant service.
 
 
 
-The Authorization service has two interfaces: one to manage (allow/revoke) the access to users, the other to confirm/deny access to a resource, which in the context of SMAll is a couple service-operation.
+The Authentication service has two interfaces: one to manage (allow/revoke) the profile verification and the other to confirm/deny the identification process, which in the context of SMAll is a couple service-operation.
 
 ## Restful Interface
 
@@ -30,8 +30,8 @@ The Authorization service has two interfaces: one to manage (allow/revoke) the a
   <tr>
     <td>Request</td>
     <td>
-      <p><code>POST /allowAccess</code></p>
-      <p><code>POST /revokeAccess</code></p>
+      <p><code>POST /askIdentification</code></p>
+      <p><code>POST /refuseIndentification</code></p>
       <pre>{
   [ "service": string, {
     "operation": [ string ]
@@ -51,7 +51,7 @@ The Authorization service has two interfaces: one to manage (allow/revoke) the a
 
 ### Management Interface
 
-    type AuthorizationType: void {
+    type AuthenticationType: void {
       .service[1,*]: string {
         .operation[1,*]: string
       }
@@ -59,23 +59,23 @@ The Authorization service has two interfaces: one to manage (allow/revoke) the a
       .usrToken: raw
     }
 
-    interface AuthorizationManagementInterface {
-      RequestResponse:  allowAccess( AuthorizationType )( string ),
-                        revokeAccess( AuthorizationType )( string )
+    interface AuthenticationManagementInterface {
+      RequestResponse:  askIdentification( AuthenticationType )( string ),
+                        refuseIndentification( AuthenticationionType )( string )
     }
 
 
-### Authorization Interface
+### Authentication Interface
   
-    type AuthorizationRequest: void {
+    type AuthenticationRequest: void {
       .usrToken: raw
       .service: string
       .operation: string
     }
 
-    interface AuthorizationInteface {
-      RequestResponse:  checkAuthorization( AuthorizationRequest )( raw ) 
-                            throws PermissionDeniedException( void ),
+    interface AuthenticationRequest {
+      RequestResponse:  checkAuthentication( AuthenticationRequest )( raw ) 
+                            throws IdentificationRefusedException( void ),
                         checkDispatcherToken( raw )( void )
                             throws DispatchTokenException( void )
     }
