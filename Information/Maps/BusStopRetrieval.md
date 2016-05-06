@@ -5,11 +5,11 @@ The BusStopRetrieval service returns a list of Bus Stops based on the given posi
 <table>
   <tr>
     <td>Request</td>
-    <td>GET<code>/busStops?{BusStopRequest}</code></td>
+    <td>GET<code>/busStopsInRadius?{RadiusRequest}</code></td>
   </tr>
   <tr>
   <td>Request</td>
-  <td><pre>{BusStopRequest}::=
+  <td><pre>{RadiusRequest}::=
     latitude={float}
     &longitude={float}
     &radius={int}</pre>
@@ -20,7 +20,7 @@ The BusStopRetrieval service returns a list of Bus Stops based on the given posi
     <td><pre>{
   [
     { "stop" : {
-        "coords" : {
+        "coordinates" : {
                    "latitude": float,
                    "longitude": float
                    },
@@ -34,3 +34,25 @@ The BusStopRetrieval service returns a list of Bus Stops based on the given posi
 </table>
 
 ## Jolie Interface
+
+```Ruby
+type RadiusRequest: void {
+  .centre: Coordinate,
+  .radius: int
+}
+
+type BusStopItem: void {
+  .busStop: BusStop
+  .line: string
+}
+
+type BusStopResponse: void {
+  .busStopItem*: BusStopItem
+}
+
+busStopsInRadius( RadiusRequest )( BusStopResponse )
+```
+
+Common Types
+- [```Coordinate```](https://github.com/small-dev/SMAll.Wiki/wiki/Types_Coordinate)
+- [```BusStop```](https://github.com/small-dev/SMAll.Wiki/wiki/Types_BusStop)

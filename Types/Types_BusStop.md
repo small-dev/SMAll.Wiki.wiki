@@ -1,6 +1,7 @@
 ```Ruby
 type BusStop: void {
   .name: string
+  .ID: string
   .coordinate: Coordinate
 }
 ```
