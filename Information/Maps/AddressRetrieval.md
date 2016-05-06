@@ -5,7 +5,10 @@ The Maps service collect all the APIs that work directly on the Map Type. Most o
 <table>
   <tr>
     <td>Request Address from Coords</td>
-    <td><code>GET /osm_address/{coords}</code></td>
+    <td>
+      GET<code>/getAddress/{coords}</code>
+      {coords} = 
+      </td>
   </tr>
   <tr>
     <td>Response</td>
