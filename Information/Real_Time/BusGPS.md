@@ -24,7 +24,14 @@ The BusGPS service returns the GPS position of a specific Bus expressed with a s
 ```Ruby
 type BusGPSRequest: void {
   .agency: string
-  .serial: integer
+  .serial: string
+}
+
+type VehiclePositionType: void {
+  .coordinate: Coordinate
+  .bearing: string
+  .odometer: string
+  .speed: int
 }
 
 interface BusGPSInterface {
@@ -34,3 +41,6 @@ interface BusGPSInterface {
 
 Common Types
 - [```Coordinate```](https://github.com/small-dev/SMAll.Wiki/wiki/Types_Coordinate)
+
+Type ```VehiclePositionType``` mirrors the definition of vehicle position
+from the [Real-time GTFS protocol](https://developers.google.com/transit/gtfs-realtime/vehicle-positions#position).
