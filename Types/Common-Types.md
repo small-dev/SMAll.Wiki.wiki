@@ -1,6 +1,2 @@
-```Java
-type Coordinates: void {
-  .latitude: float
-  .longitude: float
-}
-```
+- [Coordinate](https://github.com/small-dev/SMAll.Wiki/wiki/Types_Coordinate)
+- [BusStop](https://github.com/small-dev/SMAll.Wiki/wiki/Types_BusStop)
