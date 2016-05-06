@@ -19,7 +19,7 @@
 - [Maps](https://github.com/small-dev/SMAll.Wiki/wiki/Maps)
   - [AddressRetrieval](https://github.com/small-dev/SMAll.Wiki/wiki/AddressRetrieval) | 70%
   - [CoordinateRetrieveal](https://github.com/small-dev/SMAll.Wiki/wiki/CoordinateRetrieval) | 70%
-  - [BusStopRetrieval](https://github.com/small-dev/SMAll.Wiki/wiki/BusStopRetrieval) | 50%
+  - [BusStopRetrieval](https://github.com/small-dev/SMAll.Wiki/wiki/BusStopRetrieval) | 70%
 - [Misc](https://github.com/small-dev/SMAll.Wiki/wiki/Misc) | 0%
 - [Availability](https://github.com/small-dev/SMAll.Wiki/wiki/Availability) | 0%
 - [Delays](https://github.com/small-dev/SMAll.Wiki/wiki/Delays) | 0%

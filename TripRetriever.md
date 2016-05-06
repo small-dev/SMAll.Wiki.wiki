@@ -5,7 +5,7 @@ The TripRetriever service returns a list of the next Bus Stops of specified Bus 
 <table>
   <tr>
     <td>Request</td>
-    <td><code>GET /nextstops/{stop}/{line}</code></td>
+    <td>GET<code>/nextstops/{stop}/{line}</code></td>
   </tr>
   <tr>
     <td>Response</td>
