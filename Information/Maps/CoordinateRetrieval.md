@@ -21,31 +21,9 @@ The Maps service collect all the APIs that work directly on the Map Type. Most o
   </tr>
 </table>
 
-<table>
-  <tr>
-    <td>Request Address from Coords</td>
-    <td><code>GET /osm_address/{coords}</code></td>
-  </tr>
-  <tr>
-    <td>Response</td>
-    <td><pre>{
-  [
-    { "address" : {
-        "city" : string,
-        "street" : string,
-        "house number" : string
-        }
-    }
-  ]
-}</td>
-  </tr>
-</table>
-
-Ci Vanno pure tutte le richieste sulle Mappe?
 ## Jolie Interface
 
 <pre>
-# Ci sarà sicuro uno nativo in Jolie?
 
 type Address: void {
   .Address : void {
@@ -62,15 +40,6 @@ type Coords: void {
   }
 }
 
-type MapCoordsRequest: void {
-  .address: string
-}
-
-type MapCoordsResponse: void {
-  ._* : Coords
-}
-
-
 type MapAddressRequest: void {
   .coords: string
 }
@@ -78,10 +47,6 @@ type MapAddressRequest: void {
 
 type MapAddressResponse: void {
   ._* : Address
-}
-
-interface MapCoordsInterface {
-  RequestResponse: osm( MapCoordsRequest )( MapCoordsResponse )
 }
 
 interface MapAddressInterface {
