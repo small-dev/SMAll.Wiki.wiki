@@ -11,8 +11,7 @@ The BusGPS service returns the GPS position of a specific Bus expressed with a s
   <td>Request</td>  
   <td><pre>
   agency={string}
-  serial={string}
-  </pre></td>  
+  serial={string}</pre></td>  
   </tr>
   <tr>
     <td>Response</td>
