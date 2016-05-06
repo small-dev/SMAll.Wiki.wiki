@@ -1,6 +1,6 @@
 ```Java
-type BusStop: Type {
-  .name: String
+type BusStop: void {
+  .name: string
   .coordinate: Coordinate
 }
 ```
