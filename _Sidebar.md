@@ -1,23 +1,24 @@
 **[Control](https://github.com/small-dev/SMAll.Wiki/wiki/Control)**
 
-- [Authentication](https://github.com/small-dev/SMAll.Wiki/wiki/Authentication)
-- [Authorization](https://github.com/small-dev/SMAll.Wiki/wiki/Authorization)
-- [Service Registry](https://github.com/small-dev/SMAll.Wiki/wiki/Service-Registry)
-- [Dispatcher](https://github.com/small-dev/SMAll.Wiki/wiki/Dispatcher)
-- [Quality of Service](https://github.com/small-dev/SMAll.Wiki/wiki/Quality-of-Service)
-- [Syndication](https://github.com/small-dev/SMAll.Wiki/wiki/Syndication)
-- [Client Profile Management](https://github.com/small-dev/SMAll.Wiki/wiki/Client-Profile-Management)
-- [Control Business Intelligence](https://github.com/small-dev/SMAll.Wiki/wiki/Control-Business-Intelligence)
+- [Authentication](https://github.com/small-dev/SMAll.Wiki/wiki/Authentication) | 40%
+- [Authorization](https://github.com/small-dev/SMAll.Wiki/wiki/Authorization) | 50%
+- [Service Registry](https://github.com/small-dev/SMAll.Wiki/wiki/Service-Registry) | 0%
+- [Dispatcher](https://github.com/small-dev/SMAll.Wiki/wiki/Dispatcher) | 60%
+- [Quality of Service](https://github.com/small-dev/SMAll.Wiki/wiki/Quality-of-Service) | 0%
+- [Syndication](https://github.com/small-dev/SMAll.Wiki/wiki/Syndication) | 0%
+- [Client Profile Management](https://github.com/small-dev/SMAll.Wiki/wiki/Client-Profile-Management) | 0%
+- [Control Business Intelligence](https://github.com/small-dev/SMAll.Wiki/wiki/Control-Business-Intelligence) | 0%
 
 **[Information](https://github.com/small-dev/SMAll.Wiki/wiki/Information)**
 
-- [Real-time](https://github.com/small-dev/SMAll.Wiki/wiki/Real-time)
-- [BusStopRetrieval](https://github.com/small-dev/SMAll.Wiki/wiki/BusStopRetrieval)
-- [Timetables](https://github.com/small-dev/SMAll.Wiki/wiki/Timetables)
-- [Maps](https://github.com/small-dev/SMAll.Wiki/wiki/Maps)
-- [Misc](https://github.com/small-dev/SMAll.Wiki/wiki/Misc)
-- [Availability](https://github.com/small-dev/SMAll.Wiki/wiki/Availability)
-- [Delays](https://github.com/small-dev/SMAll.Wiki/wiki/Delays)
+- [Real-time](https://github.com/small-dev/SMAll.Wiki/wiki/Real-time) 
+  - [BusEta](https://github.com/small-dev/SMAll.Wiki/wiki/BusETA) | 60%
+  - [BusStopRetrieval](https://github.com/small-dev/SMAll.Wiki/wiki/BusStopRetrieval) | 50%
+- [Timetables](https://github.com/small-dev/SMAll.Wiki/wiki/Timetables) | 80%
+- [Maps](https://github.com/small-dev/SMAll.Wiki/wiki/Maps) | 60%
+- [Misc](https://github.com/small-dev/SMAll.Wiki/wiki/Misc) | 0%
+- [Availability](https://github.com/small-dev/SMAll.Wiki/wiki/Availability) | 0%
+- [Delays](https://github.com/small-dev/SMAll.Wiki/wiki/Delays) | 0%
 
 **[Planning](https://github.com/small-dev/SMAll.Wiki/wiki/Planning)**
 
