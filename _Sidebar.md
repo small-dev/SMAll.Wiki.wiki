@@ -5,7 +5,7 @@
 - [Service Registry](https://github.com/small-dev/SMAll.Wiki/wiki/Service-Registry) | 0%
 - [Dispatcher](https://github.com/small-dev/SMAll.Wiki/wiki/Dispatcher) | 60%
 - [Quality of Service](https://github.com/small-dev/SMAll.Wiki/wiki/Quality-of-Service) | 0%
-- [Syndication](https://github.com/small-dev/SMAll.Wiki/wiki/Syndication) | 0%
+- [Syndication](https://github.com/small-dev/SMAll.Wiki/wiki/Syndication.md) | 0%
 - [Client Management](https://github.com/small-dev/SMAll.Wiki/wiki/Client-Management) | 0%
 - [Business Intelligence](https://github.com/small-dev/SMAll.Wiki/wiki/Control-Business-Intelligence) | 0%
 
