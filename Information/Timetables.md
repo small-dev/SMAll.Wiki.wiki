@@ -24,7 +24,8 @@ The `timetable` service returns the timetable correspondent to an `agency`, a `l
 
 ## Jolie Interface
 
-<pre>type TimeTableRequest: void {
+```Ruby
+type TimeTableRequest: void {
   .agency: string
   .line: string
   .stop: string
@@ -44,6 +45,7 @@ type TimeTableResponse: void {
 
 interface TimeTableInterface {
   RequestResponse: timetable( TimeTableRequest )( TimeTableResponse )
-}</pre>
+}
+```
 
 Link to the [Jolie Interface](interfaces/timetables.iol).
