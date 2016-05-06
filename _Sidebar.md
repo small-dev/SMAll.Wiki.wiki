@@ -48,6 +48,8 @@
 
 ---
 
+### [Common Types](https://github.com/small-dev/SMAll.Wiki/wiki/Common-Types)
+
 #### Pilots
 
   - [_BlindUnibo_](https://github.com/small-dev/SMAll.Wiki/wiki/BlindUnibo)
