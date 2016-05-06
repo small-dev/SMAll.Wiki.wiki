@@ -52,7 +52,7 @@ outputPort Service {
 
 ## Dispatch Behaviour
 
-```Ruby
+```Java
 dispatch( request )( response ){
   smallReq << {
     .request = request.usrToken,
