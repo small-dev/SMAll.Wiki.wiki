@@ -14,18 +14,18 @@ The SMAll platform also defines a set of categories of services for mobility:
 
 <table class="overview">
  <tr>
-  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Information">Information</a></td>
-  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Planning">Planning</a></td>
-  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/User-Management">User Management</a></td>
-  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Business-Intelligence">Business Intelligence</a></td>
-  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Travelling">Travelling</a></td>
+  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Information/Information">Information</a></td>
+  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Planning/Planning">Planning</a></td>
+  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/User_Management/User-Management">User Management</a></td>
+  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Business_Intelligence/Business-Intelligence">Business Intelligence</a></td>
+  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Travelling/Travelling">Travelling</a></td>
  </tr>
  <tr>
-  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Booking">Booking</a></td>
-  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Payment">Payment</a></td>
-  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Ticketing">Ticketing</a></td>
-  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Roaming">Roaming</a></td>
-  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Clearing">Clearing</a></td>
+  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Booking/Booking">Booking</a></td>
+  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Payment/Payment">Payment</a></td>
+  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Ticketing/Ticketing">Ticketing</a></td>
+  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Roaming/Roaming">Roaming</a></td>
+  <td><a href="https://github.com/small-dev/SMAll.Wiki/wiki/Clearing/Clearing">Clearing</a></td>
  </tr>
 </table>
 
