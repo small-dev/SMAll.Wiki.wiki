@@ -20,6 +20,11 @@ The BusGPS service returns the GPS position of a specific Bus expressed with a s
   .serial: integer
 }
 
+type BusGPSResponse: void{
+.latitude: float
+.longitude: float
+}
+
 interface BusGPSInterface {
-  RequestResponse: BusGPS( BusGPSRequest )(  )
+  RequestResponse: BusGPS( BusGPSRequest )(BusGPSResponse )
 }</pre>
