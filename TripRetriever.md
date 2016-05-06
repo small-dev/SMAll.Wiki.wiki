@@ -8,6 +8,11 @@ The TripRetriever service returns a list of the next Bus Stops of specified Bus 
     <td>GET<code>/nextstops/{stop}/{line}</code></td>
   </tr>
   <tr>
+  <td>Request</td>
+  <td><pre>stop={string}
+line={string}</pre></td>
+  </tr>
+  <tr>
     <td>Response</td>
     <td><pre>{
   [
