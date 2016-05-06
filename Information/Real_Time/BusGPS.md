@@ -5,7 +5,7 @@ The BusGPS service returns the GPS position of a specific Bus expressed with a s
 <table>
   <tr>
     <td>Request</td>
-    <td><code>GET /busGPS/{agency}/{serial}</code></td>
+    <td>GET <code>/busGPS/{agency}/{serial}</code></td>
   </tr>
   <tr>
     <td>Response</td>
@@ -15,16 +15,16 @@ The BusGPS service returns the GPS position of a specific Bus expressed with a s
 
 ## Jolie Interface
 
-<pre>type BusGPSRequest: void {
+```Ruby
+type BusGPSRequest: void {
   .agency: string
   .serial: integer
 }
 
-type BusGPSResponse: void{
-.latitude: float
-.longitude: float
-}
-
 interface BusGPSInterface {
-  RequestResponse: BusGPS( BusGPSRequest )(BusGPSResponse )
-}</pre>
+  RequestResponse: BusGPS( BusGPSRequest )( Coordinate )
+}
+```
+
+Common Types
+- [```Coordinate```](https://github.com/small-dev/SMAll.Wiki/wiki/Types_Coordinate)
