@@ -5,7 +5,7 @@ The Maps service collect all the APIs that work directly on the Map Type. Most o
 <table>
   <tr>
     <td>Request Coords from Address</td>
-    <td><code>GET /osm/{address}</code></td>
+    <td><code>GET /osm_coords/{address}</code></td>
   </tr>
   <tr>
     <td>Response</td>
@@ -24,7 +24,7 @@ The Maps service collect all the APIs that work directly on the Map Type. Most o
 <table>
   <tr>
     <td>Request Address from Coords</td>
-    <td><code>GET /osm/{coords}</code></td>
+    <td><code>GET /osm_address/{coords}</code></td>
   </tr>
   <tr>
     <td>Response</td>
