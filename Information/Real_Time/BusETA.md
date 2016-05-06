@@ -24,4 +24,5 @@ type TimeTableRequest: void {
 
 interface BusETAInterface {
   RequestResponse: busETA( TimeTableRequest )( string )
-}```
+}
+```
