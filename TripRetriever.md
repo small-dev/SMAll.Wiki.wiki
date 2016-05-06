@@ -29,7 +29,7 @@ The TripRetriever service returns a list of the next Bus Stops of specified Bus 
 
 ## Jolie Interface
 
-```
+```Ruby
 type NextBusRequest: void {
   .ID: string
   .line: string
