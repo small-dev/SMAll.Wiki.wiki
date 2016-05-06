@@ -18,17 +18,17 @@ The BusStopRetrieval service returns a list of Bus Stops based on the given posi
   <tr>
     <td>Response</td>
     <td><pre>{
-  [
-    { "stop" : {
-        "coordinates" : {
-                   "latitude": float,
-                   "longitude": float
-                   },
-        "line" : string
-        },
-      "time" : string
-    }
-  ]
+[
+{ "stop" : {
+    "coordinates" : {
+      "latitude": float,
+      "longitude": float
+    },
+    "line" : string
+  },
+  "time" : string
+  }
+]
 }</pre></td>
   </tr>
 </table>
