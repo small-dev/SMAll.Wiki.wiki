@@ -69,12 +69,6 @@
     | Client  <-  Dispatcher  <-  RequestForwarder  <-  Server |
     |_______|   |____________|  |__________________|  |________|
 
-{{{{{{ blue-modern
-    Client->Dispatcher: Request
-    Dispatcher->RequestForwarder: Forward
-    RequestForwarder->Server: Request
-}}}}}}
-
 The `RequestForwarder` is put "in front" of normal services at deployment-time.
 
     forwardRequest( request )( response ){
