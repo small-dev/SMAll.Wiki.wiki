@@ -5,7 +5,7 @@ The `timetable` service returns the timetable correspondent to an `agency`, a `l
 <table>
   <tr>
     <td>Request</td>
-    <td><code>GET /timetable/{agency}/{line}/{stop}</code></td>
+    <td>GET <code>/timetable/{agency}/{line}/{stop}</code></td>
   </tr>
   <tr>
     <td>Response</td>
