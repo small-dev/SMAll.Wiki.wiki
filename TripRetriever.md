@@ -5,18 +5,23 @@ The TripRetriever service returns a list of the next Bus Stops of specified Bus 
 <table>
   <tr>
     <td>Request</td>
-    <td>GET<code>/nextstops/{stop}/{line}</code></td>
+    <td>GET<code>/nextStops/{stopID}/{line}</code></td>
   </tr>
   <tr>
   <td>Request</td>
-  <td><pre>stop={string}
-line={string}</pre></td>
+  <td><pre>
+    stopID={string}
+    line={string}
+}</pre></td>
   </tr>
   <tr>
     <td>Response</td>
     <td><pre>{
   [
-     NextBusResponse
+    "longitude" : float,
+    "latitude" : float,
+    "ID" : string,
+    "name" : string,
   ]
 }</pre></td>
   </tr>
@@ -24,31 +29,21 @@ line={string}</pre></td>
 
 ## Jolie Interface
 
-type Coords: void {
-  .coords : void {
-    .latituide: float,
-    .longitude: float
-  }
-}
-
-type Stop: void {
-  .coords : Coords,
-  .name: string
-
-}
-
+```
 type NextBusRequest: void {
-  .stop: integer
+  .ID: string
   .line: string
 }
 
 type NextBusResponse: void {
-Stop*
+  .busStop*: BusStop
 }
-
 
 interface NextBusInterface {
-  RequestResponse: nextstops( NextBusRequest )( NextBusResponse )
+  RequestResponse: nextStops( NextBusRequest )( NextBusResponse )
 }
+```
 
+Common Types
 
+- [```BusStop```](https://github.com/small-dev/SMAll.Wiki/wiki/Types_BusStop)

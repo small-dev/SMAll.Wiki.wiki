@@ -1,2 +1,3 @@
 - [Coordinate](https://github.com/small-dev/SMAll.Wiki/wiki/Types_Coordinate)
+- [Address](https://github.com/small-dev/SMAll.Wiki/wiki/Types_Address)
 - [BusStop](https://github.com/small-dev/SMAll.Wiki/wiki/Types_BusStop)
