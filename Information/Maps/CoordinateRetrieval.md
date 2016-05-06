@@ -9,7 +9,10 @@ The Maps service collect all the APIs that work directly on the Map Type. Most o
   </tr>
   <tr>
     <td>Request</td>
-    <td><pre>city={string}&street={string}&house_number={string}</pre></td>
+    <td><pre>{address}::=
+      city={string}
+      &street={string}
+      &house_number={string}</pre></td>
   </tr>
   <tr>
     <td>Response</td>
