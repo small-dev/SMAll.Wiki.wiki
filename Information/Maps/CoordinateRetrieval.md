@@ -33,7 +33,8 @@ The Maps service collect all the APIs that work directly on the Map Type. Most o
 ```Ruby
 interface MapAddressInterface {
   RequestResponse: getCoordinates( Address )( Coordinate )
-}</pre>
+}
+```
 
 Common Types
 - [```Coordinate```](https://github.com/small-dev/SMAll.Wiki/wiki/Types_Coordinate)
