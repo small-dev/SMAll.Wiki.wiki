@@ -1,4 +1,4 @@
-```Java
+```Ruby
 type BusStop: void {
   .name: string
   .coordinate: Coordinate
