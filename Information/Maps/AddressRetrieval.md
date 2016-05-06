@@ -4,13 +4,18 @@ The Maps service collect all the APIs that work directly on the Map Type. Most o
 
 <table>
   <tr>
-    <td>Request Address from Coords</td>
+    <td>Request Address from Coordinates</td>
     <td>
-      GET<code>/getAddress/{coords}</code>
-      {coords} = 
+      GET<code>/getAddress/{coordinates}</code>
       </td>
   </tr>
   <tr>
+  <tr>
+  <td>Request</td>
+  <td><pre>{coordinates}::=
+    latitude={float}
+    &longitude={float}</pre></td>
+  </tr>
     <td>Response</td>
     <td><pre>{
   [
@@ -27,34 +32,13 @@ The Maps service collect all the APIs that work directly on the Map Type. Most o
 
 ## Jolie Interface
 
-<pre>
-
-type Address: void {
-  .Address : void {
-    .city: string
-    .street: string
-    .house_number: string
-  }
-}
-
-type Coords: void {
-  .coords : void {
-    .latituide: float
-    .longitude: float
-  }
-}
-
-type MapAddressRequest: void {
-  .coords: string
-}
-
-
-type MapAddressResponse: void {
-  ._* : Address
-}
-
+```Ruby
 interface MapAddressInterface {
-  RequestResponse: osm( MapAddressRequest )( MapAddressRequest )
-}</pre>
+  RequestResponse: getAddress( Coordinate )( Address )
+}
+```
 
-Link to the [Jolie Interface](interfaces/maps.iol).
+Common Types
+
+- [```Coordinate```](https://github.com/small-dev/SMAll.Wiki/wiki/Types_Coordinate)
+- [```Address```](https://github.com/small-dev/SMAll.Wiki/wiki/Types_Address)

@@ -37,5 +37,5 @@ interface MapAddressInterface {
 ```
 
 Common Types
-- [```Coordinate```](https://github.com/small-dev/SMAll.Wiki/wiki/Types_Coordinate)
 - [```Address```](https://github.com/small-dev/SMAll.Wiki/wiki/Types_Address)
+- [```Coordinate```](https://github.com/small-dev/SMAll.Wiki/wiki/Types_Coordinate)
