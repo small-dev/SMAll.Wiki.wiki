@@ -9,7 +9,7 @@ The BusGPS service returns the GPS position of a specific Bus expressed with a s
   </tr>
   <tr>
     <td>Response</td>
-    <td><pre></pre></td>
+    <td><pre>BusGPSResponse</pre></td>
   </tr>
 </table>
 
