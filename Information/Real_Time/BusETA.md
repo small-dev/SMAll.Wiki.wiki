@@ -5,7 +5,7 @@ The BusEta service returns the Estimated Time of Arrival of the next bus corresp
 <table>
   <tr>
     <td>Request</td>
-    <td><code>GET /busETA/{agency}/{line}/{stop}</code></td>
+    <td>GET <code>/busETA/{agency}/{line}/{stop}</code></td>
   </tr>
   <tr>
     <td>Response</td>
