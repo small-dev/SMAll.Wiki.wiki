@@ -17,7 +17,7 @@ The BusStopRetrieval service returns a list of Bus Stops based on the given posi
   </tr>
   <tr>
     <td>Response</td>
-    <td>```Javascript{
+    <td><pre>{
   [
     { "stop" : {
         "coordinates" : {
@@ -29,7 +29,7 @@ The BusStopRetrieval service returns a list of Bus Stops based on the given posi
       "time" : string
     }
   ]
-}```</td>
+}</pre></td>
   </tr>
 </table>
 
