@@ -6,7 +6,7 @@ The Maps service collect all the APIs that work directly on the Map Type. Most o
   <tr>
     <td>Request Address from Coordinates</td>
     <td>
-      GET<code>/getAddress/{coordinates}</code>
+      GET<code>/getAddress?{coordinates}</code>
       </td>
   </tr>
   <tr>

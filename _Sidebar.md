@@ -12,13 +12,13 @@
 **[Information](https://github.com/small-dev/SMAll.Wiki/wiki/Information)**
 
 - [Real-time](https://github.com/small-dev/SMAll.Wiki/wiki/Real-time) 
-  - [BusETA](https://github.com/small-dev/SMAll.Wiki/wiki/BusETA) | 60%
-  - [BusGPS](https://github.com/small-dev/SMAll.Wiki/wiki/BusGPS) | 60%
+  - [BusETA](https://github.com/small-dev/SMAll.Wiki/wiki/BusETA) | 70%
+  - [BusGPS](https://github.com/small-dev/SMAll.Wiki/wiki/BusGPS) | 70%
 
 - [Timetables](https://github.com/small-dev/SMAll.Wiki/wiki/Timetables) | 80%
 - [Maps](https://github.com/small-dev/SMAll.Wiki/wiki/Maps)
-  - [AddressRetrieval](https://github.com/small-dev/SMAll.Wiki/wiki/AddressRetrieval) | 60%
-  - [CoordinateRetrieveal](https://github.com/small-dev/SMAll.Wiki/wiki/CoordinateRetrieval) | 60%
+  - [AddressRetrieval](https://github.com/small-dev/SMAll.Wiki/wiki/AddressRetrieval) | 70%
+  - [CoordinateRetrieveal](https://github.com/small-dev/SMAll.Wiki/wiki/CoordinateRetrieval) | 70%
   - [BusStopRetrieval](https://github.com/small-dev/SMAll.Wiki/wiki/BusStopRetrieval) | 50%
 - [Misc](https://github.com/small-dev/SMAll.Wiki/wiki/Misc) | 0%
 - [Availability](https://github.com/small-dev/SMAll.Wiki/wiki/Availability) | 0%
