@@ -6,4 +6,4 @@ type BusStop: Type {
 ```
 
 Types references
-- [Coordinate]](https://github.com/small-dev/SMAll.Wiki/wiki/Types_Coordinate)
+- [Coordinate](https://github.com/small-dev/SMAll.Wiki/wiki/Types_Coordinate)
