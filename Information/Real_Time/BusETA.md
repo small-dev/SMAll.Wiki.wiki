@@ -15,7 +15,8 @@ The BusEta service returns the Estimated Time of Arrival of the next bus corresp
 
 ## Jolie Interface
 
-<pre>type TimeTableRequest: void {
+```Ruby
+type TimeTableRequest: void {
   .agency: string
   .line: string
   .stop: string
@@ -23,4 +24,4 @@ The BusEta service returns the Estimated Time of Arrival of the next bus corresp
 
 interface BusETAInterface {
   RequestResponse: busETA( TimeTableRequest )( string )
-}</pre>
+}```
