@@ -6,8 +6,8 @@
 - [Dispatcher](https://github.com/small-dev/SMAll.Wiki/wiki/Dispatcher) | 60%
 - [Quality of Service](https://github.com/small-dev/SMAll.Wiki/wiki/Quality-of-Service) | 0%
 - [Syndication](https://github.com/small-dev/SMAll.Wiki/wiki/Syndication) | 0%
-- [Client Profile Management](https://github.com/small-dev/SMAll.Wiki/wiki/Client-Profile-Management) | 0%
-- [Control Business Intelligence](https://github.com/small-dev/SMAll.Wiki/wiki/Control-Business-Intelligence) | 0%
+- [Client Profile Mngmt](https://github.com/small-dev/SMAll.Wiki/wiki/Client-Profile-Management) | 0%
+- [Control BI](https://github.com/small-dev/SMAll.Wiki/wiki/Control-Business-Intelligence) | 0%
 
 **[Information](https://github.com/small-dev/SMAll.Wiki/wiki/Information)**
 
