@@ -1,3 +1,3 @@
 Travelling:
 
-- [nextStop](nextStop): show the next stop based on the GPS position;
+- [TripRetriever](https://github.com/small-dev/SMAll.Wiki/wiki/TripRetriever): shows the next sequence of stops based on the GPS position;
