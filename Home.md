@@ -10,6 +10,8 @@ The core of the SMAll platform is a category of services for building a marketpl
 
 **<a href="https://github.com/small-dev/SMAll.Wiki/wiki/Control">Control</a>**
 
+Control contains services for managing the cloud of services (deployment, etc) and for setting and retrieving metering and monitoring data on deployed services.
+
 The SMAll platform also defines a set of categories of services for mobility:
 
 <table class="overview">
