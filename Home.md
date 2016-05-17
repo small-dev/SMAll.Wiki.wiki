@@ -1,5 +1,7 @@
 Welcome to the SMAll wiki!
 
+<a href="https://github.com/small-dev/SMAll.Wiki/wiki"><img width="50%" src="https://raw.githubusercontent.com/small-dev/SMAll.Wiki/master/small_logo.png" align="center" ></a>
+
 This wiki contains the documentation for the architecture of the SMAll Platform
 
 ## Overview
