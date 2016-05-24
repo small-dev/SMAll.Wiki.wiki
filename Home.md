@@ -87,6 +87,7 @@ The SMAll platform also defines a set of categories of services for mobility:
                 <li>
                   SIRI/JSON/MQTT? - <a href="http://mqtt.org/">documentation</a>
                 </li>
+                <li>JSON REAL-TIME GTFS - <a href="https://developers.google.com/transit/gtfs-realtime/code-samples#javascript_nodejs">documentation</a></li>
               </ul>
               <li>
                 Generic
