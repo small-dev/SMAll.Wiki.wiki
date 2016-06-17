@@ -26,7 +26,6 @@ The BusStopRetrieval service returns a list of Bus Stops based on the given posi
        },
        "line" : string
       },
-      "time" : string
     }
   ]
 }</pre></td>
