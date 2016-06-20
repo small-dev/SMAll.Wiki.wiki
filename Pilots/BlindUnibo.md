@@ -11,7 +11,7 @@ BLIND UNIBO PILOT
     <td>Response</td>
     <td><pre>{
   [
-
+TO DO
   ]
 }</pre></td>
   </tr>
@@ -27,7 +27,7 @@ BLIND UNIBO PILOT
     <td>Response</td>
     <td><pre>{
   [
-
+TO DO
   ]
 }</pre></td>
   </tr>
@@ -79,6 +79,39 @@ BLIND UNIBO PILOT
         "capolinea" : string
         }
     }
+  ]
+}</pre></td>
+  </tr>
+</table>
+
+<table>
+  <h1> GET ETA</h1>
+  <tr>
+    <td>Request</td>
+    <td>GET <code> agency/agency_id/busStop/stop_id/line/line_id/getETA </code></td>
+  </tr>
+  <tr>
+    <td>Response</td>
+    <td><pre>{
+  [
+    { "delay" : string TO DO!
+    }
+  ]
+}</pre></td>
+  </tr>
+</table>
+
+<table>
+  <h1> NEXT STOPS</h1>
+  <tr>
+    <td>Request</td>
+    <td>GET <code> agency/agency_id/busStop/stop_id/line/line_id/nextstops </code></td>
+  </tr>
+  <tr>
+    <td>Response</td>
+    <td><pre>{
+  [
+<a href="https://github.com/small-dev/SMAll.Wiki/wiki/BusStopRetrieval"> BusStopResponse </a>
   ]
 }</pre></td>
   </tr>
