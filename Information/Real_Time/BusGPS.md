@@ -29,9 +29,9 @@ type BusGPSRequest: void {
 
 type VehiclePositionType: void {
   .coordinate: Coordinate
-  .bearing: string
-  .odometer: string
-  .speed: int
+  .bearing?: string
+  .odometer?: string
+  .speed?: int
 }
 
 interface BusGPSInterface {
