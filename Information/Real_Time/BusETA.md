@@ -10,11 +10,11 @@ The BusEta service returns the Estimated Time of Arrival of the next bus corresp
   <tr>
   <td>Request Parameters</td>
   <td><pre>
-{
+
   "agency": string,
   "line": string,
   "stop": string
-}
+
   </pre></td>
   </tr>
   <tr>
