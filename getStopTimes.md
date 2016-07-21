@@ -15,11 +15,11 @@ The `getStopTimes` service returns the timetable correspondent to an `agency`, a
  <td><pre>
 {
   "date": {
-    "month": 0,
-    "year": 0,
-    "day": 0
+    "month": int,
+    "year": int,
+    "day": int
   },
-  "direction_id": 0,
+  "direction_id": int,
   "route_id": "string",
   "stop_id": "string"
 }
