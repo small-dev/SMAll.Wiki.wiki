@@ -8,7 +8,7 @@ The BusEta service returns the Estimated Time of Arrival of the next bus corresp
     <td>GET <code>/busETA/{agency}/{line}/{stop}</code></td>
   </tr>
   <tr>
-  <td>Request</td>
+  <td>Request Parameters</td>
   <td><pre>
 {
   "agency": string,
