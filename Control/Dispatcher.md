@@ -1,4 +1,9 @@
-# Tentative Dispatcher Service implementation
+The current prototype for the dispatcher is the [Router](https://github.com/small-dev/SMAll.Wiki/wiki/Router) service.
+
+---
+## Tentative Dispatcher Service implementation
+
+---
 
 ## Types and Interfaces
 
