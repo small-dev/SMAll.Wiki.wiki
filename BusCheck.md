@@ -55,7 +55,7 @@ type TripMonitorRequest: void {
 
 interface BusCheckInterface {
   RequestResponse:
-    getMonitorInfo( GetMonitorInfoRequest )( GetMonitorInfoResponse ), 
-    tripMonitor( TripMonitorRequest )( TripMonitorResponse ) throws BusNotFound
+    tripMonitor( TripMonitorRequest )( TripMonitorResponse ) throws BusNotFound,
+    getMonitorInfo( GetMonitorInfoRequest )( GetMonitorInfoResponse )
 }
 ```
