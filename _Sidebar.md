@@ -19,7 +19,8 @@
 - Maps
   - [AddressRetrieval](https://github.com/small-dev/SMAll.Wiki/wiki/AddressRetrieval) | 70%
   - [CoordinateRetrieveal](https://github.com/small-dev/SMAll.Wiki/wiki/CoordinateRetrieval) | 70%
-  - [getStopsInRadiousByCoordiantes](https://github.com/small-dev/SMAll.Wiki/wiki/getStopsInRadiusByCoordinates) | 70%
+  - [getStopsInRadiousByCoordiantes](https://github.com/small-dev/SMAll.Wiki/wiki/getStopsInRadiusByCoordinates) | 80%
+  - [getStopsInRadiousByAddress](https://github.com/small-dev/SMAll.Wiki/wiki/getStopsInRadiusByAddress) | 80%
 - [Misc](https://github.com/small-dev/SMAll.Wiki/wiki/Misc) | 0%
 - [Availability](https://github.com/small-dev/SMAll.Wiki/wiki/Availability) | 0%
 - [Delays](https://github.com/small-dev/SMAll.Wiki/wiki/Delays) | 0%
