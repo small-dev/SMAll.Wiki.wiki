@@ -173,4 +173,88 @@
   </tr>
 </table>
 
+## Jolie Interfaces 
 
+type GetBusStopsInRadiusByAddressRequest: void {
+   .address: string
+   .radius: double
+   .max_items: int
+}
+
+type getBusStopsInRadiusByCoordinatesRequest: void {
+   .stop_lon: double
+   .stop_lat: double
+   .radius: double
+   .max_items: int
+}
+
+type GetBusStopsInRadiusResponse: void {
+  .stops*: void {
+    .info: GTFS_Stops
+    .routes*: void {
+      .id: string
+      .direction_id: int
+    }
+  }
+}
+
+type GetNextTripStopsRequest: void {
+    .route_id: string
+    .direction_id: int
+    .start_stop_id: string
+    .end_stop_id: string
+    .date: void {
+      .year: int
+      .month: int
+      .day: int
+    }
+    .time: void {
+      .hour: int
+      .minute: int
+      .second: int
+    }
+}
+
+type GetNextTripStopsResponse: void {
+    .stops*: void {
+        .stop_id: string
+        .stop_name: string
+        .stop_lon: double
+        .stop_lat: double
+        .departure_time: string
+    }
+}
+
+type ETARequest: void {
+  .stop: string
+  .route: string
+}
+
+type ETAResponse: void {
+  .result?: void {
+      .route: string
+      .eta: string
+      .serial: string
+  }
+  .missingRealtimeData?: bool
+}
+
+type ETAResponseType: ETAResponse
+
+interface BlindUniboInterface {
+  RequestResponse:
+    /**! @Rest: method=get;  */
+    getBusStopsInRadiusByAddress( GetBusStopsInRadiusByAddressRequest )( GetBusStopsInRadiusResponse ),
+
+    /**! @Rest: method=get;  */
+    getBusStopsInRadiusByCoordinates( getBusStopsInRadiusByCoordinatesRequest )( GetBusStopsInRadiusResponse ),
+
+    /**! @Rest:  method=post; */
+    getNextTripStops( GetNextTripStopsRequest )( GetNextTripStopsResponse )
+}
+
+interface BusETAInterface {
+  RequestResponse: getBusEta( ETARequest )( ETAResponseType ) throws MissingRealtimeData
+}
+
+```
