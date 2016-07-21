@@ -6,7 +6,7 @@ The `getStopTimes` service returns the timetable correspondent to an `agency`, a
   <tr>
     <td>Request</td>
     <td>GET <code>/timetable/{agency}/{line}/{stop}</code></td>
-
+    <td>
 
 
 {
@@ -19,6 +19,8 @@ The `getStopTimes` service returns the timetable correspondent to an `agency`, a
   "route_id": "string",
   "stop_id": "string"
 }
+
+</td>
   </tr>
   <tr>
     <td>Response</td>
