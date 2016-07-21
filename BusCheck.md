@@ -32,8 +32,9 @@ BusCheck tracks and logs the delays of buses.
   </tr>
 </table>
 
+## Jolie Interfaces 
 
-```
+```ruby
 type GetMonitorInfoRequest: void {
     .token: string
 }
