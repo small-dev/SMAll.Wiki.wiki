@@ -13,7 +13,7 @@
 **[Information](https://github.com/small-dev/SMAll.Wiki/wiki/Information)**
 
 - [Real-time](https://github.com/small-dev/SMAll.Wiki/wiki/Real-time) 
-  - [BusETA](https://github.com/small-dev/SMAll.Wiki/wiki/BusETA) | 70%
+  - [BusETA](https://github.com/small-dev/SMAll.Wiki/wiki/BusETA) | 80%
   - [BusGPS](https://github.com/small-dev/SMAll.Wiki/wiki/BusGPS) | 70%
 
 - [Schedules](https://github.com/small-dev/SMAll.Wiki/wiki/Schedules)
