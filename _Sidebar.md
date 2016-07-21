@@ -55,7 +55,7 @@
 #### Pilots
 
   - [_BlindUnibo_](https://github.com/small-dev/SMAll.Wiki/wiki/BlindUnibo)
-  - [_BusCheck_](https://github.com/small-dev/SMAll.Wiki/wiki/BusCheck)
-    - [BusCheckCentral](https://github.com/small-dev/SMAll.Wiki/wiki/BusCheck)
-    - [BusReport](https://github.com/small-dev/SMAll.Wiki/wiki/BusCheck)
+  - [_BusCheck_](https://github.com/small-dev/SMAll.Wiki/wiki/BusCheckUnibo)
+    - [BusCheckCentral](https://github.com/small-dev/SMAll.Wiki/wiki/BusCheckCentral)
+    - [BusReport](https://github.com/small-dev/SMAll.Wiki/wiki/BusCheckReport)
   - [_Dynamic Planner_](https://github.com/small-dev/SMAll.Wiki/wiki/Dynamic-Planner)
