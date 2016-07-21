@@ -41,22 +41,22 @@ The `getStopTimes` service returns the timetable correspondent to an `agency`, a
 ## Jolie Interface
 
 ```Ruby
-type TimeTableRequest: void {
-  .agency: string
-  .line: string
-  .stop: string
+type getStopTimeRequest: void {
+  .date : void {
+    .month: int,
+    .year: int,
+    .day: int
+  },
+  .direction_id: int,
+  .route_id: string,
+  .stop_id: string
 }
 
-type TripType: void {
-  .trip : void {
-    .agency: string
-    .id: string
+type getStopTimeResponse: void {
+
+  .departure_time*:{ 
+    
   }
-  .time: string
-}
-
-type TimeTableResponse: void {
-  ._* : TripType
 }
 
 interface TimeTableInterface {
