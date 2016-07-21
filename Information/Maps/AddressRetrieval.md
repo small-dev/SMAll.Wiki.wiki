@@ -1,6 +1,7 @@
 
 ---
 Deprecated. The service is provided by the [Geocoder](https://platform.smartcommunitylab.it/openservice/services/1) service 
+
 ---
 
 The Maps service collect all the APIs that work directly on the Map Type. Most of the APIs invoke OpenStreetMap services.
