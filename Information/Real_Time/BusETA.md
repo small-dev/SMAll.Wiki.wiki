@@ -9,27 +9,49 @@ The BusEta service returns the Estimated Time of Arrival of the next bus corresp
   </tr>
   <tr>
   <td>Request</td>
-  <td><pre>agency={string}
-  line={string}
-  stop={string}
+  <td><pre>
+{
+  "agency": "string",
+  "line": "string",
+  "stop": "string"
+}
   </pre></td>
   </tr>
   <tr>
     <td>Response</td>
-    <td><pre>string</pre></td>
+    <td><pre>
+{
+  "route": "string",
+  "eta": "string",
+  "serial": "string"
+}
+
+</pre></td>
   </tr>
 </table>
 
 ## Jolie Interface
 
 ```Ruby
-type TimeTableRequest: void {
+type busEtaRequest: void {
   .agency: string
-  .line: string
   .stop: string
+  .route: string
 }
 
-interface BusETAInterface {
-  RequestResponse: busETA( TimeTableRequest )( string )
+type busEtaResponse: void {
+  .route: string
+  .eta: string
+  .serial: string
+}
+
+type MissingRealtimeDataResponse: void {
+  .missingRealtimeData: bool
+}
+
+type ETAResponseType: ETAResponse | MissingRealtimeDataResponse
+
+interface BusETA {
+  RequestResponse: getBusEta( ETARequest )( ETAResponseType ) throws MissingRealtimeData
 }
 ```
