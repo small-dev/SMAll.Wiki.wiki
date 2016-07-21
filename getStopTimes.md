@@ -1,4 +1,4 @@
-The `timetable` service returns the timetable correspondent to an `agency`, a `line`, and a `stop` on that line.
+The `getStopTimes` service returns the timetable correspondent to an `agency`, a `line`, and a `stop` for a given time.
 
 ## Restful Interface
 
@@ -6,18 +6,26 @@ The `timetable` service returns the timetable correspondent to an `agency`, a `l
   <tr>
     <td>Request</td>
     <td>GET <code>/timetable/{agency}/{line}/{stop}</code></td>
+
+{
+  "date": {
+    "month": 0,
+    "year": 0,
+    "day": 0
+  },
+  "direction_id": 0,
+  "route_id": "string",
+  "stop_id": "string"
+}
   </tr>
   <tr>
     <td>Response</td>
     <td><pre>{
-  [
-    { "trip" : {
-        "agency" : string,
-        "id" : string
-        },
-      "time" : string
-    }
+{
+  "departure_time": [
+    "string"
   ]
+}
 }</pre></td>
   </tr>
 </table>
