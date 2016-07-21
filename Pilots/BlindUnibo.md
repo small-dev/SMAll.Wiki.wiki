@@ -128,6 +128,7 @@
   <td>GET <code> agency/agency_id/busStop/stop_id/line/line_id/getETA </code></td>
   </tr>
   <tr>
+  <td>Body Request</td>
   <td><pre>
 {
   "date": {
