@@ -12,7 +12,7 @@ The `getStopTimes` service returns the timetable correspondent to an `agency`, a
   <tr>
     <td>Request</td>
 
- <td>
+ <td><pre>
 {
   "date": {
     "month": 0,
@@ -23,7 +23,7 @@ The `getStopTimes` service returns the timetable correspondent to an `agency`, a
   "route_id": "string",
   "stop_id": "string"
 }
-
+</pre>
 </td>
   </tr>
   <tr>
