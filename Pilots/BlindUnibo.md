@@ -175,6 +175,7 @@
 
 ## Jolie Interfaces 
 
+```ruby
 type GetBusStopsInRadiusByAddressRequest: void {
    .address: string
    .radius: double
