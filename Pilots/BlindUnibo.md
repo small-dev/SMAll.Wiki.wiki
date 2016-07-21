@@ -105,19 +105,21 @@
 </table>
 
 <table>
-  <h3> GET ETA</h3>
+  <h3>busEta</h3>
   <tr>
     <td>Request</td>
-    <td>GET <code> agency/agency_id/busStop/stop_id/line/line_id/getETA </code></td>
+    <td>GET <code>/busETA?line={line}%stop={stop}</code></td>
   </tr>
   <tr>
     <td>Response</td>
-    <td><pre>{
-  [
-    { "delay" : string TO DO!
-    }
-  ]
-}</pre></td>
+    <td><pre>
+{
+  "route": string,
+  "eta": int,
+  "serial": string
+}
+
+</pre></td>
   </tr>
 </table>
 
