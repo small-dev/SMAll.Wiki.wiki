@@ -11,9 +11,9 @@ The BusEta service returns the Estimated Time of Arrival of the next bus corresp
   <td>Request</td>
   <td><pre>
 {
-  "agency": "string",
-  "line": "string",
-  "stop": "string"
+  "agency": string,
+  "line": string,
+  "stop": string
 }
   </pre></td>
   </tr>
@@ -21,9 +21,9 @@ The BusEta service returns the Estimated Time of Arrival of the next bus corresp
     <td>Response</td>
     <td><pre>
 {
-  "route": "string",
-  "eta": "string",
-  "serial": "string"
+  "route": string,
+  "eta": int,
+  "serial": string
 }
 
 </pre></td>
@@ -41,7 +41,7 @@ type busEtaRequest: void {
 
 type busEtaResponse: void {
   .route: string
-  .eta: string
+  .eta: int
   .serial: string
 }
 
