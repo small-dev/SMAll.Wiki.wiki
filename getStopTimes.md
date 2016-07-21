@@ -7,6 +7,8 @@ The `getStopTimes` service returns the timetable correspondent to an `agency`, a
     <td>Request</td>
     <td>GET <code>/timetable/{agency}/{line}/{stop}</code></td>
 
+
+
 {
   "date": {
     "month": 0,
