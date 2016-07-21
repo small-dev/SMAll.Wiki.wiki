@@ -3,7 +3,8 @@
 - [Authentication](https://github.com/small-dev/SMAll.Wiki/wiki/Authentication) | 40%
 - [Authorization](https://github.com/small-dev/SMAll.Wiki/wiki/Authorization) | 50%
 - [Service Registry](https://github.com/small-dev/SMAll.Wiki/wiki/Service-Registry) | 0%
-- [Dispatcher](https://github.com/small-dev/SMAll.Wiki/wiki/Dispatcher) | 60%
+- [Dispatcher](https://github.com/small-dev/SMAll.Wiki/wiki/Dispatcher) | 50%
+- [Router](https://github.com/small-dev/SMAll.Wiki/wiki/Router) | 80%
 - [Quality of Service](https://github.com/small-dev/SMAll.Wiki/wiki/Quality-of-Service) | 0%
 - [Syndication](https://github.com/small-dev/SMAll.Wiki/wiki/Syndication) | 0%
 - [Client Management](https://github.com/small-dev/SMAll.Wiki/wiki/Client-Management) | 0%
