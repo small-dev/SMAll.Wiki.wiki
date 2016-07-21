@@ -34,7 +34,7 @@
   - [Mobility Profile](https://github.com/small-dev/SMAll.Wiki/wiki/Mobility-Profile) | 0%
 
 **[Travelling](https://github.com/small-dev/SMAll.Wiki/wiki/Travelling)**
-  - [getNextTrip](https://github.com/small-dev/SMAll.Wiki/wiki/Travelling/getNextTrip) | 80%
+  - [getNextTrip](https://github.com/small-dev/SMAll.Wiki/wiki/getNextTrip) | 80%
 
 **[Booking](https://github.com/small-dev/SMAll.Wiki/wiki/Booking)**
 
