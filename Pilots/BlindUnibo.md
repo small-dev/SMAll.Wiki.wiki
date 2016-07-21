@@ -1,59 +1,50 @@
 BLIND UNIBO PILOT
 
-## Restful Interface
-
 <table>
+  <h1> getBusStopsInRadiusByAddress</h1>
   <tr>
     <td>Request</td>
-    <td>GET <code> Address -> Coordinates </code></td>
+    <td>GET <code> /stops?address={address}&radius={radius}&max_items={max_items}</code></td>
   </tr>
   <tr>
     <td>Response</td>
     <td><pre>{
-  [
-TO DO
-  ]
-}</pre></td>
-  </tr>
-</table>
-
-
-<table>
-  <tr>
-    <td>Request</td>
-    <td>GET <code> Coordinates -> Address </code></td>
-  </tr>
-  <tr>
-    <td>Response</td>
-    <td><pre>{
-  [
-TO DO
-  ]
-}</pre></td>
-  </tr>
-</table>
-
-<span> TO DO! OSM DEPLOYMENT </span>
-
-
-<table>
-  <h1> BUS STOPS 1</h1>
-  <tr>
-    <td>Request</td>
-    <td>GET <code> coords/lat,long/radius/int/agency/agency_id/BusStopPerLine </code></td>
-  </tr>
-  <tr>
-    <td>Response</td>
-    <td><pre>{
-  [
-    { "stopline" : {
-        "id_fermata" : int,
-        "nome_fermata" : string,
-        "address" : string,
-        "id_linea" : int,
-        "linea" : string,
-        "capolinea" : string
+  "stops": [
+    {
+      "routes": [
+        {
+          "direction_id": int,
+          "id": string
         }
+      ],
+      "info": {
+        "wheelchair_boarding": [
+          int
+        ],
+        "stop_code": string,
+        "stop_url": [
+          string
+        ],
+        "stop_desc": [
+          string
+        ],
+        "stop_name": string,
+        "location_type": [
+          int
+        ],
+        "parent_station": [
+          int
+        ],
+        "zone_id": [
+          string
+        ],
+        "stop_lon": float,
+        "stop_id": string,
+        "stop_lat": float,
+        "stop_timezone": [
+          string
+        ]
+      }
     }
   ]
 }</pre></td>
@@ -61,23 +52,51 @@ TO DO
 </table>
 
 <table>
-  <h1> BUS STOPS 2</h1>
+  <h1> getBusStopsInRadiusByCoordinates</h1>
   <tr>
     <td>Request</td>
-    <td>GET <code> address/...(OSM).../radius/int/agency/agency_id/BusStopPerLine </code></td>
+    <td>GET <code> /stops?stop_lat={stop_lat}&stop_lon={stop_lon}&radius={radius}&max_items={max_items}</code></td>
   </tr>
   <tr>
     <td>Response</td>
-    <td><pre>{
-  [
-    { "stopline" : {
-        "id_fermata" : int,
-        "nome_fermata" : string,
-        "address" : string,
-        "id_linea" : int,
-        "linea" : string,
-        "capolinea" : string
+    <td><pre>
+{
+  "stops": [
+    {
+      "routes": [
+        {
+          "direction_id": int,
+          "id": string
         }
+      ],
+      "info": {
+        "wheelchair_boarding": [
+          int
+        ],
+        "stop_code": string,
+        "stop_url": [
+          string
+        ],
+        "stop_desc": [
+          string
+        ],
+        "stop_name": string,
+        "location_type": [
+          int
+        ],
+        "parent_station": [
+          int
+        ],
+        "zone_id": [
+          string
+        ],
+        "stop_lon": int,
+        "stop_id": string,
+        "stop_lat": int,
+        "stop_timezone": [
+          string
+        ]
+      }
     }
   ]
 }</pre></td>
@@ -102,16 +121,46 @@ TO DO
 </table>
 
 <table>
-  <h1> NEXT STOPS</h1>
+  <h1>POST <code>/getNextTrip</code></h1>
   <tr>
-    <td>Request</td>
-    <td>GET <code> agency/agency_id/busStop/stop_id/line/line_id/nextstops </code></td>
+  <td>Request</td>
+  <td><pre>
+{
+  "date": {
+    "month": int,
+    "year": int,
+    "day": int
+  },
+  "time": {
+    "hour": int,
+    "minute": int,
+    "second": int
+  },
+  "direction_id": int,
+  "route_id": string,
+  "start_stop_id": string, 
+  "max_trips": int,       
+  "end_stop_id": "string" 
+}
+}</pre></td>
   </tr>
   <tr>
     <td>Response</td>
     <td><pre>{
-  [
-<a href="https://github.com/small-dev/SMAll.Wiki/wiki/BusStopRetrieval"> BusStopResponse </a>
+"trips": [
+  {
+     "trip_id": string,
+     "service_id": string,
+      "stops": [
+        {
+          "stop_lon": float,
+          "stop_id": string,
+          "stop_lat": float,
+          "departure_time": string,
+          "stop_name": string
+        }
+      ]
+    }
   ]
 }</pre></td>
   </tr>
