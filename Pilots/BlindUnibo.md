@@ -1,7 +1,8 @@
-BLIND UNIBO PILOT
+## BLIND UNIBO PILOT
 
+## Restful Interfaces
 <table>
-  <h1> getBusStopsInRadiusByAddress</h1>
+
   <tr>
     <td>Request</td>
     <td>GET <code> /stops?address={address}&radius={radius}&max_items={max_items}</code></td>
@@ -52,7 +53,7 @@ BLIND UNIBO PILOT
 </table>
 
 <table>
-  <h1> getBusStopsInRadiusByCoordinates</h1>
+  <h3> getBusStopsInRadiusByCoordinates</h3>
   <tr>
     <td>Request</td>
     <td>GET <code> /stops?stop_lat={stop_lat}&stop_lon={stop_lon}&radius={radius}&max_items={max_items}</code></td>
@@ -104,7 +105,7 @@ BLIND UNIBO PILOT
 </table>
 
 <table>
-  <h1> GET ETA</h1>
+  <h3> GET ETA</h3>
   <tr>
     <td>Request</td>
     <td>GET <code> agency/agency_id/busStop/stop_id/line/line_id/getETA </code></td>
@@ -121,7 +122,7 @@ BLIND UNIBO PILOT
 </table>
 
 <table>
-  <h1>POST <code>/getNextTrip</code></h1>
+  <h3>POST <code>/getNextTrip</code></h3>
   <tr>
   <td>Request</td>
   <td><pre>
