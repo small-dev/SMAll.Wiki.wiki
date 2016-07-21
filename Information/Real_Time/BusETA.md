@@ -5,13 +5,12 @@ The BusEta service returns the Estimated Time of Arrival of the next bus corresp
 <table>
   <tr>
     <td>Request</td>
-    <td>GET <code>/busETA/{agency}/{line}/{stop}</code></td>
+    <td>GET <code>/busETA/{line}/{stop}</code></td>
   </tr>
   <tr>
   <td>Request Parameters</td>
   <td><pre>
 
-  "agency": string,
   "line": string,
   "stop": string
 
@@ -34,7 +33,6 @@ The BusEta service returns the Estimated Time of Arrival of the next bus corresp
 
 ```Ruby
 type busEtaRequest: void {
-  .agency: string
   .stop: string
   .route: string
 }
