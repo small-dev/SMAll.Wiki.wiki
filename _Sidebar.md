@@ -16,7 +16,8 @@
   - [BusETA](https://github.com/small-dev/SMAll.Wiki/wiki/BusETA) | 70%
   - [BusGPS](https://github.com/small-dev/SMAll.Wiki/wiki/BusGPS) | 70%
 
-- [Timetables](https://github.com/small-dev/SMAll.Wiki/wiki/Timetables) | 80%
+- [Schedules](https://github.com/small-dev/SMAll.Wiki/wiki/Schedules)
+- [getStopTimes](https://github.com/small-dev/SMAll.Wiki/wiki/getStopTimes) | 80%
 - Maps
   - [AddressRetrieval](https://github.com/small-dev/SMAll.Wiki/wiki/AddressRetrieval) | 70%
   - [CoordinateRetrieveal](https://github.com/small-dev/SMAll.Wiki/wiki/CoordinateRetrieval) | 70%
