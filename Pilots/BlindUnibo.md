@@ -122,9 +122,12 @@
 </table>
 
 <table>
-  <h3>POST <code>/getNextTrip</code></h3>
+  <h3>getNextTrip</h3>
   <tr>
   <td>Request</td>
+  <td>GET <code> agency/agency_id/busStop/stop_id/line/line_id/getETA </code></td>
+  </tr>
+  <tr>
   <td><pre>
 {
   "date": {
