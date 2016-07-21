@@ -41,26 +41,23 @@ The `getStopTimes` service returns the timetable correspondent to an `agency`, a
 ## Jolie Interface
 
 ```Ruby
-type getStopTimeRequest: void {
-  .date : void {
-    .month: int,
-    .year: int,
-    .day: int
-  },
-  .direction_id: int,
-  .route_id: string,
+type GetStopTimesRequest: void {
+  .route_id: string
   .stop_id: string
-}
-
-type getStopTimeResponse: void {
-
-  .departure_time*:{ 
-    
+  .direction_id: int
+  .date: void {
+      .year: int
+      .month: int
+      .day: int
   }
 }
 
-interface TimeTableInterface {
-  RequestResponse: timetable( TimeTableRequest )( TimeTableResponse )
+type GetStopTimesResponse: void {
+  .departure_time*: string
+}
+
+interface GTFSCoreInterfaceGetStopTimes {
+  RequestResponse: getStopTimes( GetStopTimesRequest )( GetStopTimesResponse )
 }
 ```
 
