@@ -5,7 +5,7 @@ The `getStopTimes` service returns the timetable correspondent to an `agency`, a
 <table>
   <tr>
     <td>Request</td>
-    <td>POST <code>/getstoptimes/{agency}/{line}/{stop}</code></td>
+    <td>POST <code>/getstoptimes</code></td>
 
  </tr>
 
